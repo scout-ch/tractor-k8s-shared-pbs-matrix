@@ -90,6 +90,8 @@ spec:
             portType: HostPort
     serverName: chat.tractor.scout.ch
     synapse:
+      image:
+        tag: v1.167.1
       additional:
         user-directory.yaml:
           config: |
